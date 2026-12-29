@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Curseurama : 86 packs de curseurs à regarder de près</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Une vitrine de 86 packs de curseurs. Chacun se regarde en plein ou en contour, avec quatre flèches, deux mains et ses 17 pointeurs.">
+<meta name="theme-color" content="#0d0e10">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Curseurama">
+<meta property="og:description" content="86 packs de curseurs à regarder de près.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kymoa.github.io/curseurama/apercu.jpg">
+<link rel="icon" href="icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mur" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="tete">
+  <p class="marque">Curseurama</p>
+  <p class="credit">D’après <a href="https://custom-cursor.com/" rel="noopener">custom-cursor.com</a></p>
+  <button id="tout" class="lien" type="button" aria-haspopup="dialog">Tous les packs</button>
+</header>
+
+<main class="salle">
+  <h1 class="nom" id="nom" lang="en"></h1>
+  <section class="scene" id="scene" aria-label="Le pack en vitrine">
+    <div class="tablette" aria-hidden="true"></div>
+    <div id="plateau"></div>
+    <p class="legende" id="legende" role="status"></p>
+  </section>
+  <div class="reglages">
+    <div class="remplissage" id="remplissage" role="group" aria-label="Remplissage"><span class="trait" aria-hidden="true"></span></div>
+    <div class="formes" role="group" aria-label="Formes">
+      <div class="lot" id="fleches"><span class="rond" aria-hidden="true"></span></div>
+      <div class="lot" id="mains"><span class="rond" aria-hidden="true"></span></div>
+    </div>
+  </div>
+  <div class="ecrin" id="ecrin" role="group" aria-label="Les 17 pointeurs du pack"></div>
+</main>
+
+<nav class="rail" id="rail" aria-label="Les packs, rangés par couleur"><div class="file" id="file"><span class="lum" aria-hidden="true"></span></div></nav>
+
+<dialog class="collection" id="collection" aria-label="Tous les packs">
+  <div class="barre">
+    <input id="chercher" type="search" placeholder="Chercher un pack" aria-label="Chercher un pack" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <button class="lien" id="fermer" type="button">Fermer</button>
+  </div>
+  <div class="defile">
+    <div class="grille" id="grille"></div>
+    <p class="vide" id="vide" hidden><span></span> <button class="lien" type="button">Voir tous les packs</button></p>
+    <p class="mentions">Couleurs d’après les packs de <a href="https://custom-cursor.com/" rel="noopener">custom-cursor.com</a>, pour un usage personnel et non commercial. Cette page n’a aucun lien avec eux.</p>
+  </div>
+</dialog>
+
+<noscript><p style="padding:24px">Cette vitrine a besoin de JavaScript pour dessiner les curseurs.</p></noscript>
+<script src="donnees.js"></script>
+<script src="vitrine.js"></script>
+</body>
+</html>
