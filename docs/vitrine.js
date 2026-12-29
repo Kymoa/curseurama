@@ -42,7 +42,8 @@ function lireAdresse() {
 function ecrireAdresse() {
   const mots = [PACKS[e.i].s, e.t === "p" ? "plein" : "contour", FLECHES[e.f][0], MAINS[e.m][0]];
   if (!duo(e.r)) mots.push(sansAccent(ROLES[e.r]).replaceAll(" ", "-"));
-  history.replaceState(null, "", "#" + mots.join("/"));
+  // Certains navigateurs refusent trop de changements d'adresse à la suite : le pack doit changer quand même.
+  try { history.replaceState(null, "", "#" + mots.join("/")); } catch {}
 }
 const duo = r => r === NORMAL || r === LIEN;
 
